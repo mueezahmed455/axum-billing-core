@@ -1,5 +1,7 @@
 # axum-billing-core
 
+[![CI](https://github.com/mueezahmed455/axum-billing-core/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/axum-billing-core/actions/workflows/ci.yml)
+
 Zero-dependency Rust billing domain core (`edition = "2024"`, `std` only).
 
 ## Scope (Honest Note)
