@@ -1,0 +1,7 @@
+[package]
+name = "axum-billing-core"
+version = "0.1.0"
+edition = "2024"
+description = "Zero-dependency Rust billing core: subscription state machine, exact minor-unit proration, webhook idempotency, and transactional outbox."
+
+[dependencies]
